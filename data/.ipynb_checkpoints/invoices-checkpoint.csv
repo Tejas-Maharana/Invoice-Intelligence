@@ -1,0 +1,6 @@
+Invoice_ID,Customer_Name,Product,Category,Quantity,Price,Discount,GST,Total_Amount,Payment_Method,Payment_Status,Invoice_Date
+INV001,Rahul Sharma,Laptop,Electronics,1,55000,2000,18,62540,UPI,Paid,2026-01-05
+INV002,Priya Singh,Keyboard,Accessories,2,1200,100,18,2714,Card,Paid,2026-01-07
+INV003,Amit Kumar,Monitor,Electronics,1,15000,500,18,17110,Cash,Pending,2026-01-10
+INV004,Neha Das,Mouse,Accessories,3,800,0,18,2832,UPI,Paid,2026-01-12
+INV005,Rohan Patel,Printer,Office,1,9500,500,18,10620,Card,Cancelled,2026-01-15
